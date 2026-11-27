@@ -2,6 +2,8 @@
 
 A website about nutrition, written in Romanian. It explains macronutrients and micronutrients, has separate pages for vitamins and minerals, and includes a short history of dietary practices.
 
+![Home page](docs/screenshots/home.jpg)
+
 It was one of my first web projects (2023), built with HTML and CSS and a PHP contact form.
 
 ## Pages
